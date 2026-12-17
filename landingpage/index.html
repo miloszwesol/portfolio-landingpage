@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Talk to agent</title>
+    <link rel="icon" href="assets/logoshort.png">
+</head>
+<body>
+    <header>
+        <div class="container navbar">
+            <div id="logo">
+                <a href="#" class="logo"><img src="assets/logo.png" alt="Talk to Agent"></a>
+            </div>  
+
+            <div class="navdrawer">
+                <nav class="nav">
+                    <div class="navdrop">
+                        <a href="#agents" class="navtrigger">AI Agents
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </a>
+                        <div class="navmenu">
+                            <a href="#agents">AI Lead Generation</a>
+                            <a href="#agents">AI Customer Support</a>
+                            <a href="#agents">AI Sales Agent</a>
+                            <a href="#agents">AI BDR</a>
+                        </div>
+                    </div>
+
+                    <div class="navdrop">
+                        <a href="#industries" class="navtrigger">Industry
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </a>
+                        <div class="navmenu">
+                            <a href="#industries">E-commerce</a>
+                            <a href="#industries">Healthcare</a>
+                            <a href="#industries">Real Estate</a>
+                            <a href="#industries">Travel & Hospitality</a>
+                        </div>
+                    </div>
+
+                    <div class="navdrop">
+                        <a href="#company" class="navtrigger">Company
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </a>
+                        <div class="navmenu">
+                            <a href="#features">Features</a>
+                            <a href="#howitworks">How It Works</a>
+                            <a href="#testimonials">Testimonials</a>
+                            <a href="#faq">FAQ</a>
+                        </div>
+                    </div>
+
+                    <a href="#blogs">Blogs</a>
+                    <a href="#pricing">Pricing</a>
+                </nav>
+
+                <div class="logins">
+                    <a href="#login">Login</a>
+                    <a href="#signup">Sign Up</a>
+                    <a href="#bookademo" class="navcta">Book a Demo</a>
+                </div>
+            </div>
+
+            <button type="button" class="navtoggle" id="navtoggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+    
+    <main>
+        <h1 id="maintitle">Build AI Agents <br>For Your business</h1>
+        <p id="p1">Automate visitor interactions to handle inquiries, capture leads and<br>deliver real-time results – all without coding.</p>
+    
+        <section class="hero-visual">
+            <div class="cta-buttons hero-btns">
+                <a href="#start" class="btn-cta-primary">Start for Free</a>
+                <a href="#demo" class="btn-cta-secondary">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z"/>
+                    </svg>
+                    Request Demo
+                </a>
+            </div>
+
+            <img src="assets/hero-wave.png" alt="" class="hero-wave-bg">
+
+            <form class="ai-prompt-box">
+                <svg class="prompt-icon" viewBox="0 0 24 24" fill="#6d4aff">
+                    <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z"/>
+                </svg>
+                <input type="text" id="prompt-input" name="prompt" placeholder="Looking for quick answers or personalized?">
+                <button type="submit" class="prompt-submit" aria-label="Send">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                    </svg>
+                </button>
+            </form>
+        </section>
+
+        <section class="agentssec" id="agents">
+            <div class="container">
+                <div class="agentshead">
+                    <span class="agentstag">AI AGENT TYPES</span>
+                    <h2 id="agentstitle">Discover the Perfect AI Agent<br>for Your Needs</h2>
+                </div>
+                <div class="agentsgrid">
+                    <div class="agentcard">
+                        <img src="assets/agent1.png" alt="AI Lead Generation Agent" class="agentimg">
+                        <h3>AI Lead<br>Generation Agent</h3>
+                        <p class="agentdesc">Convert website visitors into leads with smart, conversational flows. This AI agent captures user intent, collects contact info, and syncs with your CRM.</p>
+                        <p class="agentlink">Learn more about <a href="#">AI Lead Generation Agent</a></p>
+                    </div>
+
+                    <div class="agentcard">
+                        <img src="assets/agent2.png" alt="AI Customer Service Agent" class="agentimg">
+                        <h3>AI Customer<br>Service Agent</h3>
+                        <p class="agentdesc">Deliver helpful, human-like support before, during, and after a purchase. This AI agent assists with inquiries, guidance, and customer experience.</p>
+                        <p class="agentlink">Learn more about <a href="#">AI Customer Service Agent</a></p>
+                    </div>
+
+                    <div class="agentcard">
+                        <img src="assets/agent3.png" alt="AI Sales Agent" class="agentimg">
+                        <h3>AI Sales<br>Agent</h3>
+                        <p class="agentdesc">Convert website visitors into leads with smart, conversational flows. This AI agent captures user intent, collects contact info, and syncs with your CRM.</p>
+                        <p class="agentlink">Learn more about <a href="#">AI Sales Agents</a></p>
+                    </div>
+
+                    <div class="agentcard">
+                        <img src="assets/agent4.png" alt="AI Shopping Assistant" class="agentimg">
+                        <h3>AI Shopping<br>Assistant</h3>
+                        <p class="agentdesc">Guide shoppers with personalized recommendations, answer product queries, and boost conversions effortlessly.</p>
+                        <p class="agentlink">Learn more about <a href="#">AI Shopping Assistant</a></p>
+                    </div>
+
+                    <div class="agentcard">
+                        <img src="assets/agent5.png" alt="AI Real Estate Agent" class="agentimg">
+                        <h3>AI Real Estate<br>Agent</h3>
+                        <p class="agentdesc">Answer property questions, qualify home buyers, and showcase listings. Perfect for Realtors looking to automate lead interaction and discovery.</p>
+                        <p class="agentlink">Learn more about <a href="#">AI Real Estate Agents</a></p>
+                    </div>
+
+                    <div class="agentcard">
+                        <img src="assets/agent6.png" alt="AI Academic Counsellor" class="agentimg">
+                        <h3>AI Academic<br>Counsellor</h3>
+                        <p class="agentdesc">Guide students and parents in making informed academic decisions. This AI agent answers questions about courses, colleges and career pathways.</p>
+                        <p class="agentlink">Learn more about <a href="#">AI Counsellor</a></p>
+                    </div>
+
+                    <div class="agentcard">
+                        <img src="assets/agent7.png" alt="AI Financial Advisor" class="agentimg">
+                        <h3>AI Financial<br>Advisor</h3>
+                        <p class="agentdesc">Help users navigate budgeting, saving, and personal finance. This agent offers AI Suggested everyday money decisions.</p>
+                        <p class="agentlink">Learn more about <a href="#">AI Financial Advisor</a></p>
+                    </div>
+
+                    <div class="agentcard">
+                        <img src="assets/agent8.png" alt="AI Investment Advisor" class="agentimg">
+                        <h3>AI Investment<br>Advisor</h3>
+                        <p class="agentdesc">Provide intelligent, data-backed insights for investing. This agent explains market trends, investment options, and portfolio basics.</p>
+                        <p class="agentlink">Learn more about <a href="#">AI Investment Advisor</a></p>
+                    </div>
+
+                    <div class="agentcard">
+                        <img src="assets/agent9.png" alt="AI Business Development Rep" class="agentimg">
+                        <h3>AI Business<br>Development Rep</h3>
+                        <p class="agentdesc">Prospect, qualify, and start meaningful conversations with leads. This AI BDR helps you scale outreach and fill your sales pipeline without manual effort.</p>
+                        <p class="agentlink">Learn more about <a href="#">AI Business Development Rep</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="advsec">
+            <div class="container">
+                <div class="advhead">
+                    <span class="agentstag">ADVANTAGES</span>
+                    <h2 id="advtitle">Uninterrupted Engagement<br>24/7 for Every Visitor!</h2>
+                </div>
+
+                <div class="advgrid">
+                    <div class="advcard">
+                        <img src="assets/adv1bg.png" alt="" class="advbg">
+                        <div class="advtxt">
+                            <h3>Swift & Intelligent<br>Responses</h3>
+                            <p class="advdesc">Provide your customers with immediate, accurate answers that outshine traditional chatbots.</p>
+                        </div>
+                        <img src="assets/adv1.png" alt="Swift & Intelligent Responses" class="advimg">
+                    </div>
+
+                    <div class="advcard">
+                        <img src="assets/adv2bg.png" alt="" class="advbg">
+                        <div class="advtxt">
+                            <h3>Around-the-Clock Selling</h3>
+                            <p class="advdesc">Let your Gen AI Agent handle visitors day and night, ensuring smooth customer engagement & no leads are missed.</p>
+                        </div>
+                        <img src="assets/adv2.png" alt="Around-the-Clock Selling" class="advimg">
+                    </div>
+
+                    <div class="advcard advcardwide">
+                        <img src="assets/adv3bg.png" alt="" class="advbg">
+                        <div class="advtxt">
+                            <h3>Sales-Driven Conversations</h3>
+                            <p class="advdesc">Engage visitors with AI-powered responses customized to your business's unique needs, effortlessly turning them into valuable leads.</p>
+                        </div>
+                        <img src="assets/adv3.png" alt="Sales-Driven Conversations" class="advimg">
+                    </div>
+
+                    <div class="advcard">
+                        <img src="assets/adv4bg.png" alt="" class="advbg">
+                        <div class="advtxt">
+                            <h3>Your Brand, Your Identity</h3>
+                            <p class="advdesc">Completely personalize the AI Agent to reflect your brand, creating a cohesive and engaging customer experience.</p>
+                        </div>
+                        <img src="assets/adv4.png" alt="Your Brand, Your Identity" class="advimg">
+                    </div>
+
+                    <div class="advcard">
+                        <img src="assets/adv5bg.png" alt="" class="advbg">
+                        <div class="advtxt">
+                            <h3>Insightful Analytics for<br>Informed Choices</h3>
+                            <p class="advdesc">Leverage chat data insights like landing page performance and visitor demographics to refine engagement strategies and fuel growth.</p>
+                        </div>
+                        <img src="assets/adv5.png" alt="Insightful Analytics for Informed Choices" class="advimg">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="compsec" id="pricing">
+            <div class="container">
+                <div class="comphead">
+                    <span class="comptag">COMPARISON</span>
+                    <h2 id="comptitle">A Side-by-Side Comparison<br>of Talk To Agent AI</h2>
+                </div>
+
+                <div class="compgrid">
+                    <div class="compcol compcolleft">
+                        <div class="compcolhead">Talk To Agent</div>
+
+                        <div class="comprow">
+                            <svg class="compicon compyes" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                            <div class="comptxt">
+                                <h3>Conversational</h3>
+                                <p>Provides a natural, human-like conversation flow, enhancing customer engagement.</p>
+                            </div>
+                        </div>
+
+                        <div class="comprow">
+                            <svg class="compicon compyes" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                            <div class="comptxt">
+                                <h3>Define SOP</h3>
+                                <p>Create your SOP through QnA, allowing companies to set precise answers for frequently asked questions.</p>
+                            </div>
+                        </div>
+
+                        <div class="comprow">
+                            <svg class="compicon compyes" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                            <div class="comptxt">
+                                <h3>Smart Lead Generation</h3>
+                                <p>AI-driven insights to capture and qualify leads in real time, boosting conversions.</p>
+                            </div>
+                        </div>
+
+                        <div class="comprow">
+                            <svg class="compicon compyes" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                            <div class="comptxt">
+                                <h3>Multi-Language</h3>
+                                <p>Supports 180+ languages, responds accurately in selected ones for seamless sales and support.</p>
+                            </div>
+                        </div>
+
+                        <div class="comprow">
+                            <svg class="compicon compyes" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                            <div class="comptxt">
+                                <h3>No Code Setup</h3>
+                                <p>Simple, intuitive setup without the need for coding or technical expertise.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="compcol compcolright">
+                        <div class="compcolhead">Others</div>
+
+                        <div class="comprow">
+                            <svg class="compicon compno" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.47 2 2 6.47 2 12s4.47 10 10 10 10-4.47 10-10S17.53 2 12 2zm5 13.59L15.59 17 12 13.41 8.41 17 7 15.59 10.59 12 7 8.41 8.41 7 12 10.59 15.59 7 17 8.41 13.41 12 17 15.59z"/>
+                            </svg>
+                            <div class="comptxt">
+                                <h3>Robotic</h3>
+                                <p>Limited conversational abilities, often feeling robotic or scripted.</p>
+                            </div>
+                        </div>
+
+                        <div class="comprow">
+                            <svg class="compicon compno" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.47 2 2 6.47 2 12s4.47 10 10 10 10-4.47 10-10S17.53 2 12 2zm5 13.59L15.59 17 12 13.41 8.41 17 7 15.59 10.59 12 7 8.41 8.41 7 12 10.59 15.59 7 17 8.41 13.41 12 17 15.59z"/>
+                            </svg>
+                            <div class="comptxt">
+                                <h3>Lacks SOP</h3>
+                                <p>Limited or no ability to define SOPs through QnA.</p>
+                            </div>
+                        </div>
+
+                        <div class="comprow">
+                            <svg class="compicon compno" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.47 2 2 6.47 2 12s4.47 10 10 10 10-4.47 10-10S17.53 2 12 2zm5 13.59L15.59 17 12 13.41 8.41 17 7 15.59 10.59 12 7 8.41 8.41 7 12 10.59 15.59 7 17 8.41 13.41 12 17 15.59z"/>
+                            </svg>
+                            <div class="comptxt">
+                                <h3>Limited Lead Capture</h3>
+                                <p>Basic lead generation without intelligent, real-time qualification.</p>
+                            </div>
+                        </div>
+
+                        <div class="comprow">
+                            <svg class="compicon compno" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.47 2 2 6.47 2 12s4.47 10 10 10 10-4.47 10-10S17.53 2 12 2zm5 13.59L15.59 17 12 13.41 8.41 17 7 15.59 10.59 12 7 8.41 8.41 7 12 10.59 15.59 7 17 8.41 13.41 12 17 15.59z"/>
+                            </svg>
+                            <div class="comptxt">
+                                <h3>Single language only</h3>
+                                <p>Typically supports fewer languages or lacks true localization.</p>
+                            </div>
+                        </div>
+
+                        <div class="comprow">
+                            <svg class="compicon compno" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.47 2 2 6.47 2 12s4.47 10 10 10 10-4.47 10-10S17.53 2 12 2zm5 13.59L15.59 17 12 13.41 8.41 17 7 15.59 10.59 12 7 8.41 8.41 7 12 10.59 15.59 7 17 8.41 13.41 12 17 15.59z"/>
+                            </svg>
+                            <div class="comptxt">
+                                <h3>Requires Coding skills</h3>
+                                <p>Requires technical knowledge or support for setup and configuration.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="demosec" id="demo">
+            <div class="container">
+                <div class="demohead">
+                    <span class="comptag">QUICK DEMO</span>
+                    <h2 id="demotitle">Watch Talk To Agent<br>In Action</h2>
+                </div>
+
+                <div class="demobox" id="demobox">
+                    <img src="assets/demo.png" alt="Talk To Agent Demo" class="demoimg">
+                    <img src="assets/demoplay.png" alt="Play Demo" class="demoplay">
+                </div>
+            </div>
+        </section>
+
+        <section class="featsec" id="features">
+            <div class="container">
+                <div class="feathead">
+                    <span class="agentstag">FEATURES</span>
+                    <h2 id="feattitle">Why Choose Talk To Agent<br>for Your Business?</h2>
+                </div>
+
+                <div class="featgrid">
+                    <div class="featcard">
+                        <img src="assets/feat1bg.png" alt="Effortless AI Training" class="featbg">
+                    </div>
+                    <div class="featcard">
+                        <img src="assets/feat2bg.png" alt="SOP" class="featbg">
+                    </div>
+                    <div class="featcard">
+                        <img src="assets/feat3bg.png" alt="Customizable and Adaptive" class="featbg">
+                    </div>
+                    <div class="featcard">
+                        <img src="assets/feat4bg.png" alt="Intelligent Lead Capturing" class="featbg">
+                    </div>
+                    <div class="featcard">
+                        <img src="assets/feat5bg.png" alt="Multi-language Support" class="featbg">
+                    </div>
+                    <div class="featcard">
+                        <img src="assets/feat6bg.png" alt="No-code" class="featbg">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="stepsec" id="howitworks">
+            <div class="container">
+                <div class="stephead">
+                    <span class="agentstag">HOW IT WORKS</span>
+                    <h2 id="steptitle">Simple Steps to Launch Your<br>GenAI Agent</h2>
+                </div>
+
+                <div class="stepgrid">
+                    <div class="steplist">
+                        <div class="stepitem">
+                            <div class="stepleft">
+                                <img src="assets/step1.png" alt="" class="stepicon">
+                                <span class="stepbadge">STEP 1</span>
+                            </div>
+                            <div class="steptxt">
+                                <h3>Create an Account</h3>
+                                <p>Quickly start building your GenAI Agent in minutes.</p>
+                            </div>
+                        </div>
+
+                        <div class="stepitem">
+                            <div class="stepleft">
+                                <img src="assets/step2.png" alt="" class="stepicon">
+                                <span class="stepbadge">STEP 2</span>
+                            </div>
+                            <div class="steptxt">
+                                <h3>AI Learns Automatically</h3>
+                                <p>GenAI Agent automatically learns from your website.</p>
+                            </div>
+                        </div>
+
+                        <div class="stepitem">
+                            <div class="stepleft">
+                                <img src="assets/step3.png" alt="" class="stepicon">
+                                <span class="stepbadge">STEP 3</span>
+                            </div>
+                            <div class="steptxt">
+                                <h3>Define SOP</h3>
+                                <p>Manually Add Questions & Responses for Tailored interactions</p>
+                            </div>
+                        </div>
+
+                        <div class="stepitem">
+                            <div class="stepleft">
+                                <img src="assets/step4.png" alt="" class="stepicon">
+                                <span class="stepbadge">STEP 4</span>
+                            </div>
+                            <div class="steptxt">
+                                <h3>Test & Add Widget</h3>
+                                <p>Test & Add GenAI Agent to your website.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stepvisual">
+                        <img src="assets/stepimg.png" alt="Simple Steps Visual" class="stepimg">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="indsec" id="industries">
+            <div class="container">
+                <div class="indhead">
+                    <span class="agentstag">INDUSTRIES</span>
+                    <h2 id="indtitle">Transforming Lead Generation<br>Across Industries</h2>
+                </div>
+
+                <div class="indbox">
+                    <div class="indtrack" id="indtrack">
+                        <article class="indcard">
+                            <img src="assets/ind1.png" alt="IT Software and Products" class="indimg">
+                        </article>
+
+                        <article class="indcard">
+                            <img src="assets/ind1.png" alt="E-commerce and Retail" class="indimg">
+                        </article>
+
+                        <article class="indcard">
+                            <img src="assets/ind1.png" alt="Real Estate" class="indimg">
+                        </article>
+
+                        <article class="indcard">
+                            <img src="assets/ind1.png" alt="Healthcare and Clinics" class="indimg">
+                        </article>
+
+                        <article class="indcard">
+                            <img src="assets/ind1.png" alt="Education and EdTech" class="indimg">
+                        </article>
+                    </div>
+
+                    <div class="indnav">
+                        <button type="button" class="indarrow" id="indprev" aria-label="Previous slide">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M15 18l-6-6 6-6"/>
+                            </svg>
+                        </button>
+
+                        <div class="inddots" id="inddots">
+                            <button type="button" class="inddot active" aria-label="Slide 1"></button>
+                            <button type="button" class="inddot" aria-label="Slide 2"></button>
+                            <button type="button" class="inddot" aria-label="Slide 3"></button>
+                            <button type="button" class="inddot" aria-label="Slide 4"></button>
+                            <button type="button" class="inddot" aria-label="Slide 5"></button>
+                        </div>
+
+                        <button type="button" class="indarrow" id="indnext" aria-label="Next slide">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M9 18l6-6-6-6"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testisec lightsec" id="testimonials">
+            <div class="container">
+                <div class="testihead">
+                    <span class="agentstag">TESTIMONIALS</span>
+                    <h2 id="testititle">How Businesses Are Thriving<br>with Talk To Agent</h2>
+                </div>
+
+                <div class="testigrid">
+                    <div class="testicol">
+                        <article class="testicard">
+                            <div class="testitop">
+                                <img src="assets/user1.png" alt="RileyTechy" class="testiavatar">
+                                <div class="testiuser">
+                                    <strong>RileyTechy</strong>
+                                    <span>@RileyTechNerd</span>
+                                </div>
+                                <img src="assets/x.png" alt="X" class="testix">
+                            </div>
+                            <p class="testitxt">Multi-language support is a game-changer! We can now engage with our global audience in their language—our conversions are up already. 🌍💬<br><span class="testihash">#Multilingual #AIChatbot</span></p>
+                        </article>
+
+                        <article class="testicard">
+                            <div class="testitop">
+                                <img src="assets/user2.png" alt="Jordan.ai" class="testiavatar">
+                                <div class="testiuser">
+                                    <strong>Jordan.ai</strong>
+                                    <span>@JordanTech</span>
+                                </div>
+                                <img src="assets/x.png" alt="X" class="testix">
+                            </div>
+                            <p class="testitxt">Our site visitors have never had such a smooth experience! This GenAI Agent feels so human—it's like having a dedicated support team online 24/7. 🚀<br><span class="testihash">#CustomerSupport #AIChatbot</span></p>
+                        </article>
+                    </div>
+
+                    <div class="testicol testicolmid">
+                        <article class="testicard">
+                            <div class="testitop">
+                                <img src="assets/user3.png" alt="JamieInnovates" class="testiavatar">
+                                <div class="testiuser">
+                                    <strong>JamieInnovates</strong>
+                                    <span>@JamieInspire</span>
+                                </div>
+                                <img src="assets/x.png" alt="X" class="testix">
+                            </div>
+                            <p class="testitxt">Adding this GenAI Agent was one of the best moves for our site. It answers instantly, converts like a pro, and never misses a beat. 💥<br><span class="testihash">#CustomerExperience #AI</span></p>
+                        </article>
+
+                        <article class="testicard">
+                            <div class="testitop">
+                                <img src="assets/user4.png" alt="AlexCreates" class="testiavatar">
+                                <div class="testiuser">
+                                    <strong>AlexCreates</strong>
+                                    <span>@AlexInnovates</span>
+                                </div>
+                                <img src="assets/x.png" alt="X" class="testix">
+                            </div>
+                            <p class="testitxt">Just integrated the GenAI Agent, and wow—it's pulling in leads like crazy! No more missed questions or lost visitors. Highly recommend! 🔥<br><span class="testihash">#LeadGen #ConversationalAI</span></p>
+                        </article>
+                    </div>
+
+                    <div class="testicol">
+                        <article class="testicard">
+                            <div class="testitop">
+                                <img src="assets/user5.png" alt="CaseyCode" class="testiavatar">
+                                <div class="testiuser">
+                                    <strong>CaseyCode</strong>
+                                    <span>@CaseyTheCoder</span>
+                                </div>
+                                <img src="assets/x.png" alt="X" class="testix">
+                            </div>
+                            <p class="testitxt">Our site visitors have never had such a smooth experience! This GenAI Agent feels so human—it's like having a dedicated support team online 24/7. 🚀<br><span class="testihash">#CustomerSupport #AIChatbot</span></p>
+                        </article>
+
+                        <article class="testicard">
+                            <div class="testitop">
+                                <img src="assets/user6.png" alt="TaylorDigital" class="testiavatar">
+                                <div class="testiuser">
+                                    <strong>TaylorDigital</strong>
+                                    <span>@Taylor_TechSavvy</span>
+                                </div>
+                                <img src="assets/x.png" alt="X" class="testix">
+                            </div>
+                            <p class="testitxt">Can't believe how easy it was to train and customize this AI! We've personalized responses in our brand tone, and customers love it! 🎉<br><span class="testihash">#CustomAI #EasySetup</span></p>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="trustbox">
+                    <p class="trusttitle">Trusted By 10K plus Users who has experienced</p>
+                    <div class="trustlogos">
+                        <img src="assets/logo1.png" alt="XEBO.ai">
+                        <img src="assets/logo2.png" alt="ShipDelight">
+                        <img src="assets/logo3.png" alt="Nirvana">
+                        <img src="assets/logo4.png" alt="KanTime">
+                        <img src="assets/logo5.png" alt="Hushly">
+                        <img src="assets/logo6.png" alt="MIT-ADT">
+                        <img src="assets/logo7.png" alt="IIMA">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="blogsec lightsec" id="blogs">
+            <div class="container">
+                <div class="bloghead">
+                    <span class="agentstag">BLOGS</span>
+                    <h2 id="blogtitle">Stay Ahead<br>with AI Insights</h2>
+
+                    <div class="blogtabs" id="blogtabs">
+                        <button type="button" class="blogtab active" data-tab="latest">Latest</button>
+                        <button type="button" class="blogtab" data-tab="collection">Collection</button>
+                    </div>
+                </div>
+
+                <div class="bloggrid" id="bloggrid">
+                    <article class="blogcard" data-cat="latest">
+                        <div class="blogtxt">
+                            <h3>11 Next-Gen AI Capabilities Redefining AI Agents</h3>
+                            <span class="blogdate">Mar 20, 2025</span>
+                        </div>
+                        <img src="assets/blog1.png" alt="11 Next-Gen AI Capabilities" class="blogimg">
+                    </article>
+
+                    <article class="blogcard" data-cat="latest">
+                        <div class="blogtxt">
+                            <h3>8 Ways AI Agents in Business Will Evolve by</h3>
+                            <span class="blogdate">Mar 20, 2025</span>
+                        </div>
+                        <img src="assets/blog2.png" alt="8 Ways AI Agents in Business" class="blogimg">
+                    </article>
+
+                    <article class="blogcard" data-cat="latest">
+                        <div class="blogtxt">
+                            <h3>12 Ways the Evolution of AI Agents Will Shape the Next</h3>
+                            <span class="blogdate">Mar 20, 2025</span>
+                        </div>
+                        <img src="assets/blog3.png" alt="12 Ways the Evolution of AI Agents" class="blogimg">
+                    </article>
+
+                    <article class="blogcard" data-cat="latest">
+                        <div class="blogtxt">
+                            <h3>8 No-Code Low-Code AI Predictions For The Future</h3>
+                            <span class="blogdate">Mar 20, 2025</span>
+                        </div>
+                        <img src="assets/blog4.png" alt="8 No-Code Low-Code AI Predictions" class="blogimg">
+                    </article>
+
+                    <article class="blogcard blogextra hidden" data-cat="latest">
+                        <div class="blogtxt">
+                            <h3>How Conversational AI Boosts Website Conversion Rates</h3>
+                            <span class="blogdate">Mar 14, 2025</span>
+                        </div>
+                        <img src="assets/blog1.png" alt="Conversational AI Conversion" class="blogimg">
+                    </article>
+
+                    <article class="blogcard blogextra hidden" data-cat="latest">
+                        <div class="blogtxt">
+                            <h3>Complete Guide to Training Custom SOPs for Support Bots</h3>
+                            <span class="blogdate">Mar 08, 2025</span>
+                        </div>
+                        <img src="assets/blog2.png" alt="Custom SOPs Guide" class="blogimg">
+                    </article>
+
+                    <article class="blogcard hidden" data-cat="collection">
+                        <div class="blogtxt">
+                            <h3>Enterprise AI Playbook: Scaling 24/7 Customer Support</h3>
+                            <span class="blogdate">Feb 28, 2025</span>
+                        </div>
+                        <img src="assets/blog3.png" alt="Enterprise AI Playbook" class="blogimg">
+                    </article>
+
+                    <article class="blogcard hidden" data-cat="collection">
+                        <div class="blogtxt">
+                            <h3>Multi-Language Lead Qualification Best Practices</h3>
+                            <span class="blogdate">Feb 19, 2025</span>
+                        </div>
+                        <img src="assets/blog4.png" alt="Multi-Language Lead Qualification" class="blogimg">
+                    </article>
+                </div>
+
+                <div class="blogfoot">
+                    <button type="button" class="blogviewbtn" id="blogviewbtn">
+                        <span>View All</span>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 18l6-6-6-6"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="faqsec lightsec" id="faq">
+            <div class="container">
+                <div class="faqhead">
+                    <span class="agentstag">FAQ</span>
+                    <h2 id="faqtitle">Everything You Need to Know<br>About Talk To Agent</h2>
+                </div>
+
+                <div class="faqlist" id="faqlist">
+                    <div class="faqitem">
+                        <button type="button" class="faqq">
+                            <span>What is Talk To Agent, and how does it work?</span>
+                            <svg class="faqarrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </button>
+                        <div class="faqa">
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam consequat sollicitudin libero vitae accumsan. Fusce a purus elit. Morbi blandit tincidunt elementum. Ut ut mauris ante. Mauris ut augue vitae tortor posuere porttitor id et ipsum. Pellentesque euismod turpis sapien, eu porta odio porta ac. Proin tincidunt dignissim nibh, ac euismod nulla imperdiet vitae. Integer egestas dolor ultricies nibh feugiat efficitur. Cras et nunc ante. Etiam maximus vel enim nec commodo.</p>
+                        </div>
+                    </div>
+
+                    <div class="faqitem">
+                        <button type="button" class="faqq">
+                            <span>How can Talk To Agent help improve my sales process?</span>
+                            <svg class="faqarrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </button>
+                        <div class="faqa">
+                            <p>Pellentesque nec semper massa. Vivamus lobortis purus imperdiet lobortis lacinia. Cras eu elementum mauris, id elementum orci. Mauris non est hendrerit, venenatis est nec, euismod eros. Donec ac mi euismod nisi pharetra gravida at eu arcu. Aliquam consequat venenatis lobortis. Quisque id dui id dolor consequat dictum sit amet eu ex. Cras tristique euismod orci, sit amet finibus magna feugiat vitae. Aenean sodales augue at tortor dapibus auctor. Fusce ornare odio sed iaculis congue.</p>
+                        </div>
+                    </div>
+
+                    <div class="faqitem">
+                        <button type="button" class="faqq">
+                            <span>Can Talk To Agent handle leads outside of business hours?</span>
+                            <svg class="faqarrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </button>
+                        <div class="faqa">
+                            <p>Praesent eget bibendum justo. Maecenas iaculis sapien eget dui porttitor, nec posuere sapien porttitor. Donec sollicitudin nibh dictum porttitor varius. Vestibulum mollis quam massa, in faucibus mi iaculis eget. Suspendisse arcu quam, semper vel enim vitae, mattis luctus nisi. Vivamus dapibus libero eget porttitor porta. Sed euismod auctor lacus, ac varius nibh placerat vel. Pellentesque sit amet varius est.</p>
+                        </div>
+                    </div>
+
+                    <div class="faqitem">
+                        <button type="button" class="faqq">
+                            <span>What industries does Talk To Agent cater to?</span>
+                            <svg class="faqarrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </button>
+                        <div class="faqa">
+                            <p>Fusce pulvinar justo quis nibh efficitur fermentum. Proin ac nibh libero. Duis a pretium magna. In id dui eleifend, egestas massa eget, molestie sapien. Mauris massa metus, condimentum eu turpis vitae, viverra gravida nunc. Fusce aliquam diam commodo, varius turpis eget, tempor dui. Suspendisse ornare, urna id maximus maximus, odio sapien dictum neque, et porta elit ligula id metus. Suspendisse sit amet nunc diam. Quisque porta ipsum malesuada, interdum metus non, euismod mi. Maecenas cursus velit urna, ut ullamcorper eros accumsan nec. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Duis accumsan in eros quis suscipit. Pellentesque in vestibulum quam. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae;</p>
+                        </div>
+                    </div>
+
+                    <div class="faqitem">
+                        <button type="button" class="faqq">
+                            <span>Can Talk To Agent integrate with my existing CRM?</span>
+                            <svg class="faqarrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </button>
+                        <div class="faqa">
+                            <p>Aliquam erat volutpat. Suspendisse ullamcorper nunc vel pretium posuere. Etiam maximus at purus vitae mattis. Nulla fringilla mi non blandit suscipit. Curabitur orci risus, dictum sed lobortis id, tristique eget odio. Nullam congue imperdiet iaculis. Fusce consectetur nunc et dolor suscipit sollicitudin. Aliquam est massa, viverra quis rhoncus nec, pulvinar ac leo. Morbi vehicula, orci eget placerat dignissim, tortor enim pulvinar lacus, eu maximus dui sapien sit amet sapien. Pellentesque aliquet purus eu odio fermentum iaculis.</p>
+                        </div>
+                    </div>
+
+                    <div class="faqitem">
+                        <button type="button" class="faqq">
+                            <span>How customizable is the Talk To Agent widget?</span>
+                            <svg class="faqarrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </button>
+                        <div class="faqa">
+                            <p>In porttitor dolor a dui volutpat, quis ultrices urna faucibus. Pellentesque ac consequat elit. Vivamus ut pulvinar augue. Etiam eget quam odio. Donec elementum sed elit sed viverra. Ut eu faucibus turpis, a ullamcorper justo. Donec placerat metus in rhoncus tristique. Pellentesque scelerisque, eros eu finibus ultricies, quam enim ornare ante, ut aliquet nibh est ut eros. Etiam dapibus bibendum blandit. Nulla facilisi. Sed eu nulla pulvinar, accumsan leo nec, maximus velit. Pellentesque sollicitudin nisl et augue fermentum efficitur. Curabitur posuere nulla non malesuada finibus. Fusce aliquam ante vel est faucibus, sed mollis erat aliquet. Aliquam tortor libero, placerat ut tellus ac, condimentum dapibus ipsum.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <div class="cta-banner">
+                <h2>
+                    Boost Your Business with<br>
+                    AI-Driven Lead 
+                    <span class="highlight-word">
+                        Conversion
+                        <svg class="underline-curve" viewBox="0 0 220 14" fill="none">
+                            <path d="M2 11C65 2 155 2 218 9" stroke="url(#grad)" stroke-width="3" stroke-linecap="round"/>
+                            <defs>
+                                <linearGradient id="grad" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#F59E0B"/>
+                                    <stop offset="0.5" stop-color="#A855F7"/>
+                                    <stop offset="1" stop-color="#38BDF8"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </span>
+                </h2>
+
+                <div class="cta-buttons">
+                    <a href="#start" class="btn-cta-primary">Start for Free</a>
+                    <a href="#demo" class="btn-cta-secondary">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z"/>
+                        </svg>
+                        Request Demo
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <hr class="hrfooter container">
+
+        <div class="footerfull container">
+            <div class="abtus">
+                <a href="#" class="logo"><img src="assets/logo.png" alt="Talk to Agent"></a>
+                <div class="abtus">
+                    <a href="#" class="footerlogo">
+                        
+                    </a>
+
+                    <div class="socialgrid" aria-label="Social media">
+                        <a href="#x" class="sociallink" aria-label="X" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/social1.png" alt="X">
+                        </a>
+                        <a href="#instagram" class="sociallink" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/social2.png" alt="Instagram">
+                        </a>
+                        <a href="#youtube" class="sociallink" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/social3.png" alt="YouTube">
+                        </a>
+                        <a href="#discord" class="sociallink" aria-label="Discord" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/social4.png" alt="Discord">
+                        </a>
+                        <a href="#substack" class="sociallink" aria-label="Substack" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/social5.png" alt="Substack">
+                        </a>
+                        <a href="#community" class="sociallink" aria-label="Community" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/social6.png" alt="Community">
+                        </a>
+                        <a href="#facebook" class="sociallink" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/social7.png" alt="Facebook">
+                        </a>
+                        <a href="#linkedin" class="sociallink" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/social8.png" alt="LinkedIn">
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="listy">
+                <div class="lista">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Contact us</a></li>
+                        <li><a href="#">Career</a></li>
+                    </ul>
+                </div>
+
+                <div class="lista">
+                    <h4>Comparison</h4>
+                    <ul>
+                        <li><a href="#">Chatbase vs Talk To Agent</a></li>
+                        <li><a href="#">Tidio Vs Talk To Agent</a></li>
+                        <li><a href="#">Yellow AI Vs Talk To Agent</a></li>
+                        <li><a href="#">Quickchat AI Vs Talk To Agent</a></li>
+                        <li><a href="#">Yuma AI Vs Talk To Agent</a></li>
+                        <li><a href="#">Botpress Vs Talk To Agent</a></li>
+                        <li><a href="#">Botsonic Vs Talk To Agent</a></li>
+                        <li><a href="#">SiteGPT Vs Talk To Agent</a></li>
+                        <li><a href="#">Chat Fuel Vs Talk To Agent</a></li>
+                        <li><a href="#">Chat Simple Vs Talk To Agent</a></li>
+                        <li><a href="#">ElevenLabs Vs Talk To Agent</a></li>
+                        <li><a href="#">Zoho Vs Talk To Agent</a></li>
+                    </ul>
+                </div>
+
+                <div class="lista">
+                    <h4>AI Agents</h4>
+                    <ul>
+                        <li><a href="#">AI Customer Service</a></li>
+                        <li><a href="#">AI Shopping Assistant</a></li>
+                        <li><a href="#">AI Lead Generation</a></li>
+                        <li><a href="#">AI Customer Support</a></li>
+                        <li><a href="#">AI Sales Agent</a></li>
+                        <li><a href="#">AI BDR</a></li>
+                        <li><a href="#">AI Counsellor</a></li>
+                        <li><a href="#">AI Real Estate Agent</a></li>
+                        <li><a href="#">AI Financial Advisor</a></li>
+                        <li><a href="#">AI Investment Advisor</a></li>
+                    </ul>
+                </div>
+
+                <div class="lista">
+                    <h4>Industries</h4>
+                    <ul>
+                        <li><a href="#">IT Software and Products</a></li>
+                        <li><a href="#">Education</a></li>
+                        <li><a href="#">Travel and Hospitality</a></li>
+                        <li><a href="#">Healthcare</a></li>
+                        <li><a href="#">Entertainment</a></li>
+                        <li><a href="#">E-commerce</a></li>
+                        <li><a href="#">Real Estate</a></li>
+                        <li><a href="#">Public Services</a></li>
+                    </ul>
+                </div>
+
+                <div class="lista">
+                    <h4>Tools</h4>
+                    <ul>
+                        <li><a href="#">Free AI Tools</a></li>
+                        <li><a href="#">Chatbot ROI Calculator</a></li>
+                        <li><a href="#">AI FAQ Generator</a></li>
+                        <li><a href="#">AI Chatbot Name Generator</a></li>
+                        <li><a href="#">AI Email Response Generator</a></li>
+                        <li><a href="#">AI Answer Generator</a></li>
+                        <li><a href="#">AI Letter Generator</a></li>
+                        <li><a href="#">AI Blog Title Generator</a></li>
+                        <li><a href="#">AI SaaS Brand Name Generator</a></li>
+                        <li><a href="#">Email Signature Generator</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <hr class="hrfooter container">
+
+        <div class="footerdiv container">
+            <p class="pfooter">Talk To Agent © 2025. All Rights Reserved</p>
+            <div class="divfooter2">
+                <p class="pfooter">Terms & Conditions</p>
+                <p class="pfooter">Privacy Policy</p>
+                <p class="pfooter">Cookie Policy</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
